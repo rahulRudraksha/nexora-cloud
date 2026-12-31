@@ -7,3 +7,13 @@ knowledge-base/technical-docs/
 knowledge-base/sample-data/
 scripts/
 infrastructure/
+
+backend/app/.gitkeep
+backend/tests/.gitkeep
+frontend/.gitkeep
+knowledge-base/policies/.gitkeep
+knowledge-base/product-docs/.gitkeep
+knowledge-base/technical-docs/.gitkeep
+knowledge-base/sample-data/.gitkeep
+scripts/.gitkeep
+infrastructure/.gitkeep
