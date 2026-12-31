@@ -1,0 +1,9 @@
+backend/app/
+backend/tests/
+frontend/
+knowledge-base/policies/
+knowledge-base/product-docs/
+knowledge-base/technical-docs/
+knowledge-base/sample-data/
+scripts/
+infrastructure/
