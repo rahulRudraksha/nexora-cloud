@@ -1,0 +1,74 @@
+[
+    {
+      "id": "ANS-001",
+      "query": "My payment was successful but my subscription is still inactive. What should I check?",
+      "expected_sources": [
+        "01_billing_and_payment_operations.txt",
+        "02_subscription_lifecycle_and_entitlements.txt"
+      ],
+      "expected_concepts": [
+        "Verify the payment and invoice records",
+        "Check subscription activation and provisioning",
+        "Verify entitlement provisioning",
+        "Escalate unresolved activation failures"
+      ]
+    },
+    {
+      "id": "ANS-002",
+      "query": "A customer wants to cancel their subscription and receive a refund. What are the applicable rules?",
+      "expected_sources": [
+        "03_refunds_cancellations_and_credits.txt"
+      ],
+      "expected_concepts": [
+        "Explain cancellation and refund eligibility",
+        "Distinguish cancellation from refund approval",
+        "Follow the documented approval process",
+        "Do not promise an unauthorized refund"
+      ]
+    },
+    {
+      "id": "ANS-003",
+      "query": "A customer reports a major service outage. How should support prioritize and escalate the ticket?",
+      "expected_sources": [
+        "04_support_ticket_triage_and_sla.txt",
+        "10_incident_response_and_escalation.pdf"
+      ],
+      "expected_concepts": [
+        "Assess impact and severity",
+        "Assign appropriate ticket priority",
+        "Follow SLA requirements",
+        "Escalate according to incident procedures"
+      ]
+    },
+    {
+      "id": "ANS-004",
+      "query": "How should an MCP server enforce tenant authorization before executing a billing tool?",
+      "expected_sources": [
+        "06_security_privacy_and_access_control.txt",
+        "08_ai_agent_tool_use_and_human_approval.txt",
+        "12_mcp_enterprise_integration_standard.pdf"
+      ],
+      "expected_concepts": [
+        "Authenticate the caller",
+        "Validate trusted tenant context",
+        "Enforce action-level authorization",
+        "Validate tool inputs",
+        "Audit tool operations"
+      ]
+    },
+    {
+      "id": "ANS-005",
+      "query": "How do we evaluate RAG answer quality, retrieval relevance, and citation correctness?",
+      "expected_sources": [
+        "05_knowledge_management_and_rag_governance.txt",
+        "13_rag_quality_evaluation_playbook.pdf"
+      ],
+      "expected_concepts": [
+        "Evaluate retrieval relevance",
+        "Measure answer faithfulness",
+        "Evaluate answer relevance",
+        "Verify citation correctness",
+        "Use repeatable evaluation datasets"
+      ]
+    }
+  ]

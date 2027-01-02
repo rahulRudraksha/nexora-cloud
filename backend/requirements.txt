@@ -1,0 +1,41 @@
+# Web framework and application server
+fastapi
+uvicorn[standard]
+
+# Application configuration
+pydantic-settings
+python-dotenv
+
+# Testing
+pytest
+httpx
+
+# Database ORM and PostgreSQL driver
+sqlalchemy
+psycopg[binary]
+alembic
+
+# Authentication and password security
+pwdlib[argon2]
+PyJWT
+
+email-validator
+
+# RAG framework
+langchain
+langchain-community
+langchain-text-splitters
+
+# Groq LLM integration
+langchain-groq
+
+# Jina embeddings will use LangChain community integration
+# Qdrant vector database integration
+langchain-qdrant
+qdrant-client
+
+# PDF document processing
+pypdf
+
+# Keyword-based retrieval for hybrid search
+rank-bm25

@@ -1,0 +1,42 @@
+[
+    {
+      "id": "RAG-001",
+      "query": "My payment was successful but my subscription is still inactive. What should I check?",
+      "relevant_sources": [
+        "01_billing_and_payment_operations.txt",
+        "02_subscription_lifecycle_and_entitlements.txt"
+      ]
+    },
+    {
+      "id": "RAG-002",
+      "query": "A customer wants to cancel their subscription and receive a refund. What are the applicable rules?",
+      "relevant_sources": [
+        "03_refunds_cancellations_and_credits.txt"
+      ]
+    },
+    {
+      "id": "RAG-003",
+      "query": "A customer reports a major service outage. How should support prioritize and escalate the ticket?",
+      "relevant_sources": [
+        "04_support_ticket_triage_and_sla.txt",
+        "10_incident_response_and_escalation.pdf"
+      ]
+    },
+    {
+        "id": "RAG-004",
+        "query": "How should an MCP server enforce tenant authorization before executing a billing tool?",
+        "relevant_sources": [
+          "06_security_privacy_and_access_control.txt",
+          "08_ai_agent_tool_use_and_human_approval.txt",
+          "12_mcp_enterprise_integration_standard.pdf"
+        ]
+    },
+    {
+      "id": "RAG-005",
+      "query": "How do we evaluate RAG answer quality, retrieval relevance, and citation correctness?",
+      "relevant_sources": [
+        "05_knowledge_management_and_rag_governance.txt",
+        "13_rag_quality_evaluation_playbook.pdf"
+      ]
+    }
+  ]
